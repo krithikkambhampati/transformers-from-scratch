@@ -1,0 +1,17 @@
+{
+  "config": "C5",
+  "total_params": 10257667,
+  "total_training_time_sec": 1786.866133928299,
+  "peak_gpu_memory_mb": 1731.9248046875,
+  "best_val_loss": 0.5303883441658908,
+  "val_greedy_metrics": {
+    "bit_acc": 0.9991725734364699,
+    "seq_acc": 0.8921568627450981,
+    "edit_dist": 0.15556788753237144
+  },
+  "test_metrics": {
+    "bit_acc": 0.9990119503067156,
+    "seq_acc": 0.875523965737197,
+    "edit_dist": 0.18917441224712958
+  }
+}
